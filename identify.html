@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Identify Recipes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="recipe-page">
+
+<h1 class="page-title">🍽 Recipe Gallery</h1>
+
+<div class="recipe-container" id="recipeContainer"></div>
+
+<!-- Recipe Details Popup -->
+<div id="recipeDetails" class="recipe-details">
+
+<img id="recipeImage" class="recipe-popup-img">
+
+<h2 id="recipeName"></h2>
+
+<h3>Ingredients</h3>
+<ul id="ingredientsList"></ul>
+
+<h3>Cooking Process</h3>
+<p id="recipeProcess"></p>
+
+<button onclick="closeRecipe()">Close</button>
+
+</div>
+
+<script src="identify.js"></script>
+
+</body>
+</html>

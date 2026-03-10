@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Create Recipe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="create-page">
+
+<div class="recipe-generator">
+
+<h1>🍳 AI Recipe Generator</h1>
+
+<p>Create delicious recipes using the ingredients you have</p>
+
+<textarea id="ingredients" placeholder="Enter ingredients (example: rice, tomato, onion)"></textarea>
+
+<select id="preference">
+<option value="none">No Preference</option>
+<option value="vegetarian">Vegetarian</option>
+<option value="vegan">Vegan</option>
+<option value="high-protein">High Protein</option>
+</select>
+
+<button onclick="generateRecipe()">Generate Recipe</button>
+
+<div id="recipeOutput" class="output-box"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
